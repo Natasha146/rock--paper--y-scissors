@@ -1,0 +1,59 @@
+
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins';
+}
+    
+body{
+min-height: 100vh; 
+display: flex;
+align-items: center;
+ justify-content: center;
+ background-color:palevioletred;
+background: linear-gradient( 
+to right bottom,
+);
+}
+.wrapper{
+background-color: white;
+display: flex;
+flex-direction: column;
+ align-items: center;
+gap: 2.5em;
+border: 3px solid rgb(201, 201, 201)
+border-radius: 2em;
+padding: 5em 3em;
+}
+h1{
+    font-size: 3em;
+}
+h3{
+    color: rgb(108, 178, 211);
+    font-size: 2em;
+}
+#choices button{
+    padding: 0.5em 1.2em;
+    border-radius: 0.5;
+    font-size: 3em;
+    border: 3px soild transparent;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+#choices button:hover{
+    background-color: white;
+    border: 3p soild rgb(82, 183, 223);
+    transform: scale(1.05);
+}
+#player-choice,
+#computer-choice{
+    font-size: 1.8em;
+    font-weight: 600;
+}
+#resultDisplay{
+    font-size: 3.5em;
+    border: 3px solid rgb(173, 201, 228);
+    border-radius: 0.5em;
+    padding: 10px 50px;
+}
