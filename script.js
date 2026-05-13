@@ -7,7 +7,6 @@ const choices = ["Rock", "Paper", "Scissors"];
 function Game(playerChoice) {
 
     const computerChoice = choices[Math.floor(Math.random() * 3)];
-
     const getResult = (playerChoice, compueterChoice) =>
 
         playerChoice === computerChoice ? "IT'S A TIE!😣 " :
@@ -20,8 +19,8 @@ function Game(playerChoice) {
 
     const result= getResult(playerChoice,computerChoice);
     resultDisplay.textContent = result;
-    playDisplay.textContent ='PLAYER: ${playerChoice}';
-    computerDisplay.textContent= 'COMPUTER : ${ComputerChoice}';
+    playDisplay.textContent = `PLAYER: ${playerChoice}`;
+    computerDisplay.textContent= `COMPUTER : ${computerChoice}`;
 
     resultDisplay.style.backgroundColor=
     result === "IT'S A TIE!😣"
