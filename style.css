@@ -55,3 +55,28 @@ h3{
     padding: 10px 50px;
 }
 
+.score{
+    font-size: 2em;
+    font-weight: 700;
+    color: rgb(45, 55, 72);
+    margin-bottom: 0.2em;
+}
+
+#playerScore, #computerScore{
+    text-align: center;
+}
+
+#reset{
+    margin-top: 1em;
+    padding: 0.6em 1.2em;
+    border-radius: 0.5em;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    border: 2px solid transparent;
+}
+
+#reset:hover{
+    background-color: white;
+    border-color: rgb(82, 183, 223);
+}
